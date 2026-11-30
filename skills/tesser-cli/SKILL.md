@@ -28,7 +28,7 @@ No `tesser` command? Install it first: https://tesser.sh/docs/install.md
 
 Not logged in? Run `tesser login` yourself. It prints a link and exits: send
 it to the user, and once they say they have authorized it, run
-`tesser login --wait`, then tell them the account and org it logged in as.
+`tesser login --wait`.
 
 Putting a repo on tesser for the first time, or fixing a setup that keeps
 failing: `tesser help setup` is the guide; read all of it first.
