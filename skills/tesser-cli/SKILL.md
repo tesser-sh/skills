@@ -31,4 +31,6 @@ it to the user, and once they say they have authorized it, run
 `tesser login --wait`.
 
 Putting a repo on tesser for the first time, or fixing a setup that keeps
-failing: `tesser help setup` is the guide; read all of it first.
+failing: `tesser help setup` is the guide; read all of it before anything else.
+What it explicitly asks for, the sub-agent in its step 3 included, this skill
+asks for too.
